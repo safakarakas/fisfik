@@ -1,0 +1,223 @@
+{
+ "v": 1,
+ "updated": "2026-12-05",
+ "year": 2026,
+ "facts": [
+  {
+   "group": "Ücret ve SGK",
+   "name": "Asgari ücret (brüt, aylık)",
+   "value": "33.030,00 TL",
+   "source": "https://www.alomaliye.com/2026/07/29/sgk-primleri-rehberi-2026/"
+  },
+  {
+   "group": "Ücret ve SGK",
+   "name": "Asgari ücret (net, aylık)",
+   "value": "28.075,50 TL",
+   "source": "https://www.alomaliye.com/2026/07/29/sgk-primleri-rehberi-2026/"
+  },
+  {
+   "group": "Ücret ve SGK",
+   "name": "SGK prime esas kazanç tavanı (aylık)",
+   "value": "297.270,00 TL",
+   "source": "https://www.ismmmo.org.tr/dosya/5846/Mevzuat-Dosya/09012026-2026-2-prime-esas-kazanclar.pdf"
+  },
+  {
+   "group": "Ücret ve SGK",
+   "name": "SGK işçi payı / işsizlik işçi payı",
+   "value": "%14 / %1",
+   "source": "https://www.alomaliye.com/2026/07/29/sgk-primleri-rehberi-2026/"
+  },
+  {
+   "group": "Ücret ve SGK",
+   "name": "SGK işveren payı / işsizlik işveren payı",
+   "value": "%21,75 / %2 (2 puan indirimle %19,75; imalatta 5 puan indirimle %16,75)",
+   "source": "https://www.alomaliye.com/2026/07/18/5510-sayili-kanun-2-puan-5-puan-indirim-tesviki-2026/"
+  },
+  {
+   "group": "Ücret ve SGK",
+   "name": "Damga vergisi (ücret)",
+   "value": "binde 7,59",
+   "source": "https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/bultenler/2026/2026-yili-bazi-gelir-vergisi-rakamlari.html"
+  },
+  {
+   "group": "Ücret ve SGK",
+   "name": "Kıdem tazminatı tavanı 01.01–30.06.2026",
+   "value": "64.948,77 TL",
+   "source": "https://www.alomaliye.com/2026/07/06/2026-kidem-tazminati-tavani-2-donem-guncel-tutar-ve-merak-edilenler/"
+  },
+  {
+   "group": "Ücret ve SGK",
+   "name": "Kıdem tazminatı tavanı 01.07–31.12.2026",
+   "value": "73.729,87 TL",
+   "source": "https://www.alomaliye.com/2026/07/06/2026-kidem-tazminati-tavani-2-donem-guncel-tutar-ve-merak-edilenler/",
+   "note": "Bazı haberlerde 73.729,84 TL; genelgeden kontrol et."
+  },
+  {
+   "group": "Gelir vergisi",
+   "name": "Ücret gelirleri tarifesi",
+   "value": "190.000’e kadar %15 · 400.000’e kadar %20 · 1.500.000’e kadar %27 · 5.300.000’e kadar %35 · fazlası %40",
+   "source": "https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/vergi-portali/pratik-bilgiler/oranlar/gelir-vergisi-tarifesi.html"
+  },
+  {
+   "group": "Gelir vergisi",
+   "name": "Ücret dışı gelirler tarifesi",
+   "value": "190.000’e kadar %15 · 400.000’e kadar %20 · 1.000.000’a kadar %27 · 5.300.000’e kadar %35 · fazlası %40",
+   "source": "https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/vergi-portali/pratik-bilgiler/oranlar/gelir-vergisi-tarifesi.html"
+  },
+  {
+   "group": "Gelir vergisi",
+   "name": "Serbest meslek kazancı stopajı / işyeri kira stopajı",
+   "value": "%20 / %20",
+   "source": "https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/vergi-portali/pratik-bilgiler/oranlar/gelir-vergisi-tarifesi.html"
+  },
+  {
+   "group": "Hadler",
+   "name": "Fatura düzenleme sınırı",
+   "value": "12.000 TL",
+   "source": "https://www.alomaliye.com/2025/12/31/vergi-usul-kanunu-genel-tebligi-sira-no-588/"
+  },
+  {
+   "group": "Hadler",
+   "name": "Doğrudan gider yazılabilecek demirbaş sınırı",
+   "value": "12.000 TL (KDV hariç)",
+   "source": "https://www.alomaliye.com/2025/12/31/vergi-usul-kanunu-genel-tebligi-sira-no-588/"
+  },
+  {
+   "group": "Gecikme",
+   "name": "Gecikme zammı ve gecikme faizi (aylık)",
+   "value": "%3,2 (27.11.2026’dan beri; 13.11.2025–26.11.2026 arası %3,7)",
+   "source": "https://www.turmob.org.tr/ekutuphane/Read/0147ba68-e06e-4947-b224-aab34a7c1b34"
+  },
+  {
+   "group": "Diğer",
+   "name": "KDV oranları",
+   "value": "%1 · %10 · %20",
+   "source": "https://www.gib.gov.tr"
+  },
+  {
+   "group": "Diğer",
+   "name": "Kurumlar vergisi oranı",
+   "value": "%25",
+   "source": "https://www.gib.gov.tr"
+  }
+ ],
+ "params": {
+  "minWage": 3303000,
+  "sgkCeiling": 29727000,
+  "sgkEmployee": 14,
+  "unempEmployee": 1,
+  "sgkEmployer": 21.75,
+  "unempEmployer": 2,
+  "stampPerMille": 7.59,
+  "wageTariff": [
+   [
+    19000000,
+    15
+   ],
+   [
+    40000000,
+    20
+   ],
+   [
+    150000000,
+    27
+   ],
+   [
+    530000000,
+    35
+   ],
+   [
+    0,
+    40
+   ]
+  ],
+  "otherTariff": [
+   [
+    19000000,
+    15
+   ],
+   [
+    40000000,
+    20
+   ],
+   [
+    100000000,
+    27
+   ],
+   [
+    530000000,
+    35
+   ],
+   [
+    0,
+    40
+   ]
+  ],
+  "severanceCeilings": [
+   {
+    "from": "2026-01-01",
+    "amount": 6494877
+   },
+   {
+    "from": "2026-07-01",
+    "amount": 7372987
+   }
+  ],
+  "lateRates": [
+   {
+    "from": "2024-05-21",
+    "rate": 4.5
+   },
+   {
+    "from": "2025-11-13",
+    "rate": 3.7
+   },
+   {
+    "from": "2026-11-27",
+    "rate": 3.2
+   }
+  ],
+  "smmStopaj": 20,
+  "rentStopaj": 20,
+  "vat": 20
+ },
+ "calendar": {
+  "holidays": [
+   "2026-03-20",
+   "2026-03-21",
+   "2026-03-22",
+   "2026-05-27",
+   "2026-05-28",
+   "2026-05-29",
+   "2026-05-30",
+   "2027-03-09",
+   "2027-03-10",
+   "2027-03-11",
+   "2027-05-16",
+   "2027-05-17",
+   "2027-05-18",
+   "2027-05-19"
+  ],
+  "overrides": {},
+  "notes": {}
+ },
+ "news": [],
+ "links": [
+  {
+   "name": "GİB duyurular",
+   "url": "https://www.gib.gov.tr/duyurular"
+  },
+  {
+   "name": "Resmî Gazete",
+   "url": "https://www.resmigazete.gov.tr"
+  },
+  {
+   "name": "SGK duyurular",
+   "url": "https://www.sgk.gov.tr/Duyuru"
+  },
+  {
+   "name": "TÜRMOB mevzuat",
+   "url": "https://www.turmob.org.tr/mevzuat"
+  }
+ ]
+}
